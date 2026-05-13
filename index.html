@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAC XY Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="editor-shell">
+      <div class="workspace">
+        <div class="canvas-stage">
+          <aside class="canvas-toolbar" aria-label="Canvas tools">
+            <button id="drawTool" class="tool-button is-active" type="button" title="Draw" aria-label="Draw">
+              <span class="material-symbols-outlined" aria-hidden="true">edit</span>
+            </button>
+            <button id="eraseTool" class="tool-button" type="button" title="Erase" aria-label="Erase">
+              <span class="material-symbols-outlined" aria-hidden="true">ink_eraser</span>
+            </button>
+            <button id="clearBtn" class="tool-button" type="button" title="Clear" aria-label="Clear">
+              <span class="material-symbols-outlined" aria-hidden="true">delete_sweep</span>
+            </button>
+            <button id="invertBtn" class="tool-button" type="button" title="Invert" aria-label="Invert">
+              <span class="material-symbols-outlined" aria-hidden="true">invert_colors</span>
+            </button>
+            <button id="fillBtn" class="tool-button" type="button" title="Fill" aria-label="Fill">
+              <span class="material-symbols-outlined" aria-hidden="true">format_color_fill</span>
+            </button>
+            <button id="gridToggle" class="tool-button is-active" type="button" title="Toggle grid" aria-label="Toggle grid">
+              <span class="material-symbols-outlined" aria-hidden="true">grid_4x4</span>
+            </button>
+          </aside>
+
+          <div class="canvas-wrap">
+            <div class="canvas-meta">
+              <div class="meta-row">
+                <strong>252 × 252</strong>
+                <span id="modeValue">Draw</span>
+              </div>
+              <div class="meta-row">
+                <span id="hoveredValue">-</span>
+                <span id="pixelCount">0 px</span>
+              </div>
+            </div>
+            <div id="canvasViewport" class="canvas-viewport grid-on">
+              <canvas id="pixelCanvas" width="252" height="252"></canvas>
+              <div class="grid-overlay" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="export-dock">
+          <div class="export-bar">
+            <button id="copyBtn" class="export-button" type="button">Copy</button>
+            <button id="toggleOutputBtn" class="export-button export-button-secondary" type="button" aria-expanded="false">
+              View Code
+            </button>
+          </div>
+          <div class="export-options">
+            <label class="export-toggle">
+              <input id="wrapToggle" type="checkbox">
+              <span>Wrap in function</span>
+            </label>
+            <input id="functionNameInput" class="function-name-input is-hidden" type="text" placeholder="function name" aria-label="Function name">
+          </div>
+          <div id="outputPanel" class="output-panel is-collapsed">
+            <textarea id="output" spellcheck="false" readonly></textarea>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+=IF(C3=1,"dac_xy("&"0x"&@INDIRECT(TEXT(ADDRESS(2,@CELL("col",INDIRECT(@CELL("address",C3)))),""))&","&"0x"&@INDIRECT(TEXT(ADDRESS(@CELL("row",INDIRECT(@CELL("address",C3))),2),""))&");","")
