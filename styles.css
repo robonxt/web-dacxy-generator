@@ -50,10 +50,22 @@ input {
 
 .canvas-toolbar {
   display: grid;
-  gap: 4px;
+  gap: 8px;
   padding: 2px;
   background: var(--panel);
   border: 1px solid var(--line);
+}
+
+.toolbar-group {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ececec;
+}
+
+.toolbar-group:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 
 .tool-button,
@@ -62,6 +74,26 @@ input {
   background: var(--panel);
   color: var(--ink);
   cursor: pointer;
+}
+
+.tool-button:disabled {
+  color: #b8b8b8;
+  cursor: default;
+}
+
+.tool-button-history {
+  background: #f5f7fa;
+  color: #3f5368;
+  border-color: #cfd9e3;
+}
+
+.tool-button-history:hover:not(:disabled) {
+  background: #e8eef5;
+}
+
+.tool-button-action {
+  background: #fbfbfb;
+  color: #555555;
 }
 
 .tool-button {
@@ -234,7 +266,21 @@ input {
   }
 
   .canvas-toolbar {
-    grid-template-columns: repeat(6, 28px);
+    grid-template-columns: repeat(3, auto);
     width: fit-content;
+  }
+
+  .toolbar-group {
+    grid-auto-flow: column;
+    grid-auto-columns: 28px;
+    padding-right: 8px;
+    padding-bottom: 0;
+    border-right: 1px solid #ececec;
+    border-bottom: 0;
+  }
+
+  .toolbar-group:last-child {
+    padding-right: 0;
+    border-right: 0;
   }
 }

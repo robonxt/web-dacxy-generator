@@ -15,24 +15,45 @@
       <div class="workspace">
         <div class="canvas-stage">
           <aside class="canvas-toolbar" aria-label="Canvas tools">
-            <button id="drawTool" class="tool-button is-active" type="button" title="Draw" aria-label="Draw">
-              <span class="material-symbols-outlined" aria-hidden="true">edit</span>
-            </button>
-            <button id="eraseTool" class="tool-button" type="button" title="Erase" aria-label="Erase">
-              <span class="material-symbols-outlined" aria-hidden="true">ink_eraser</span>
-            </button>
-            <button id="clearBtn" class="tool-button" type="button" title="Clear" aria-label="Clear">
-              <span class="material-symbols-outlined" aria-hidden="true">delete_sweep</span>
-            </button>
-            <button id="invertBtn" class="tool-button" type="button" title="Invert" aria-label="Invert">
-              <span class="material-symbols-outlined" aria-hidden="true">invert_colors</span>
-            </button>
-            <button id="fillBtn" class="tool-button" type="button" title="Fill" aria-label="Fill">
-              <span class="material-symbols-outlined" aria-hidden="true">format_color_fill</span>
-            </button>
-            <button id="gridToggle" class="tool-button is-active" type="button" title="Toggle grid" aria-label="Toggle grid">
-              <span class="material-symbols-outlined" aria-hidden="true">grid_4x4</span>
-            </button>
+            <div class="toolbar-group toolbar-group-draw" aria-label="Drawing tools">
+              <button id="drawTool" class="tool-button is-active" type="button" title="Draw" aria-label="Draw">
+                <span class="material-symbols-outlined" aria-hidden="true">edit</span>
+              </button>
+              <button id="eraseTool" class="tool-button" type="button" title="Erase" aria-label="Erase">
+                <span class="material-symbols-outlined" aria-hidden="true">ink_eraser</span>
+              </button>
+              <button id="lineTool" class="tool-button" type="button" title="Line" aria-label="Line">
+                <span class="material-symbols-outlined" aria-hidden="true">horizontal_rule</span>
+              </button>
+              <button id="squareTool" class="tool-button" type="button" title="Square" aria-label="Square">
+                <span class="material-symbols-outlined" aria-hidden="true">crop_square</span>
+              </button>
+              <button id="circleTool" class="tool-button" type="button" title="Oval" aria-label="Oval">
+                <span class="material-symbols-outlined" aria-hidden="true">radio_button_unchecked</span>
+              </button>
+            </div>
+            <div class="toolbar-group toolbar-group-history" aria-label="History controls">
+              <button id="undoBtn" class="tool-button tool-button-history" type="button" title="Undo" aria-label="Undo">
+                <span class="material-symbols-outlined" aria-hidden="true">undo</span>
+              </button>
+              <button id="redoBtn" class="tool-button tool-button-history" type="button" title="Redo" aria-label="Redo">
+                <span class="material-symbols-outlined" aria-hidden="true">redo</span>
+              </button>
+            </div>
+            <div class="toolbar-group toolbar-group-actions" aria-label="Canvas actions">
+              <button id="clearBtn" class="tool-button tool-button-action" type="button" title="Clear" aria-label="Clear">
+                <span class="material-symbols-outlined" aria-hidden="true">delete_sweep</span>
+              </button>
+              <button id="invertBtn" class="tool-button tool-button-action" type="button" title="Invert" aria-label="Invert">
+                <span class="material-symbols-outlined" aria-hidden="true">invert_colors</span>
+              </button>
+              <button id="fillBtn" class="tool-button tool-button-action" type="button" title="Fill" aria-label="Fill">
+                <span class="material-symbols-outlined" aria-hidden="true">format_color_fill</span>
+              </button>
+              <button id="gridToggle" class="tool-button tool-button-action is-active" type="button" title="Toggle grid" aria-label="Toggle grid">
+                <span class="material-symbols-outlined" aria-hidden="true">grid_4x4</span>
+              </button>
+            </div>
           </aside>
 
           <div class="canvas-wrap">
